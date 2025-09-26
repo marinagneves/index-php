@@ -1,0 +1,9 @@
+CREATE TABLE usuarios{
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    data_criação TIMESTAMP,
+    nome_usuario VARCHAR (256) NOT NULL,
+    senha_usuario VARCHAR (256) NOT NULL,
+    log VARCHAR (256) NOT NULL
+};
+
+INSERT INTO usuarios(nome_usuario,senha_usuario,log)VALUES("kaynan","kaynao","Usuário criado")
